@@ -1,0 +1,38 @@
+{
+  "filter_rules": [
+    {
+      "column_name": "收/支",
+      "match_value": "支出",
+      "is_exclude": false
+    },
+    {
+      "column_name": "当前状态",
+      "match_value": "已全额退款",
+      "is_exclude": true
+    },
+    {
+      "column_name": "当前状态",
+      "match_value": "对方已退还",
+      "is_exclude": true
+    },
+    {
+      "column_name": "交易对方",
+      "match_value": "上海交通大学",
+      "is_exclude": false
+    },
+    {
+      "column_name": "交易对方",
+      "match_value": "云裳物联",
+      "is_exclude": false
+    },
+    {
+      "column_name": "交易对方",
+      "match_value": "LAWSON",
+      "is_exclude": false
+    }
+  ],
+  "selected_export_columns": [
+    "金额(元)"
+  ],
+  "output_name": "提取后的账单列表_生活.xlsx"
+}
